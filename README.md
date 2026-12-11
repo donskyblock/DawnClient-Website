@@ -8,5 +8,5 @@ The website for Dawn Client
 
 Contributing:
 Make a fork of the repository and make a clear and concise pull request.
-Meaningless Contributions are unneeded and unwanted so please do not make them :)
+Contributions are welcome: please keep pull requests focused and explain the change.
 That's about it.
